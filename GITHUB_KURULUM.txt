@@ -1,0 +1,20 @@
+GITHUB'A YÜKLEME - KISA ANLATIM
+
+1) ZIP'i telefondan veya bilgisayardan aç.
+2) GitHub'da yeni repo oluştur: ihale-kayit-paneli
+3) ZIP içindeki dosyaları repo içine yükle:
+   - index.html
+   - manifest.json
+   - service-worker.js
+   - README.md
+   - .nojekyll
+   - icons klasörü
+4) Repo > Settings > Pages bölümüne gir.
+5) Source: Deploy from a branch
+6) Branch: main / root seç.
+7) Save'e bas.
+8) GitHub sana link verecek.
+9) Linki telefonda aç, Chrome menüsünden Ana ekrana ekle.
+
+NOT:
+Bu uygulama şifre kasası değildir. SGK, Maliye, EKAP, e-posta veya banka şifresi kaydetme.
